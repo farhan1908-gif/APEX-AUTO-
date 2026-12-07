@@ -1,0 +1,574 @@
+﻿<div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-gutter-md lg:px-gutter-lg border-b border-metallic-dark">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+        <p class="font-mono text-label-sm text-metallic-light uppercase tracking-wider" data-design-text-token="label-sm">
+          Complimentary Express Shipping on Orders Above ₹4,999
+        </p>
+        <div class="hidden md:flex items-center gap-gutter-lg">
+          <a href="/contact" class="font-mono text-label-sm text-metallic-light hover:text-light-on-primary transition-colors duration-state-change" data-design-text-token="label-sm">
+            WhatsApp Support: +91 8129080106
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <header class="store-header sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="store-header-bar max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Mark -->
+        <a href="#top" class="flex items-center gap-gutter-sm text-light-on-surface">
+          <span class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_car</span>
+          </span>
+          <span class="font-headline text-headline-sm tracking-wide uppercase" data-design-text-token="headline-sm">APEX AUTO</span>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav id="primary-navigation" aria-label="Primary" class="store-primary-nav hidden lg:flex items-center gap-gutter-xl">
+          <a href="#top" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">Home</a>
+          <a href="#categories" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Collections</a>
+          <a href="#offers" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Offers</a>
+          <a href="/shop" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Shop</a>
+          <a href="/about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">About</a>
+          <a href="/contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Utility Actions -->
+        <div class="store-header-actions flex items-center gap-gutter-sm">
+          <button type="button" data-click="toggleMobileMenu" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation" class="store-menu-toggle inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-light-outline-variant lg:hidden">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search accessories" data-click="toggleSearchBar" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+
+          <a href="/wishlist" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+            <span data-basket-count="wishlist" hidden aria-hidden="true" class="absolute -top-1 -right-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-light-primary px-1.5 font-mono text-label-sm text-light-on-primary"></span>
+          </a>
+
+          <a href="/cart" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Shopping cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span data-basket-count="cart" hidden aria-hidden="true" class="absolute -top-1 -right-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-light-primary px-1.5 font-mono text-label-sm text-light-on-primary"></span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Expandable Quick Search Bar -->
+      <div id="quick-search-bar" class="hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md lg:px-gutter-lg py-gutter-md">
+        <div class="max-w-3xl mx-auto">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+            <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Search Accessories</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+              <input id="quick-search" type="search" placeholder="Search by accessory, car make, or part (e.g. BMW floor mats, H7 LED)..." class="w-full pl-10 pr-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </div>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Cinematic Automotive Hero Banner -->
+      <section class="home-hero relative bg-light-primary text-light-on-primary overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="/images/storefront/home-hero.webp" alt="Matte black luxury sports coupe in a dark architectural studio" class="w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-primary via-light-primary/85 to-light-primary/25"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-20 lg:py-32">
+          <div class="home-hero-content max-w-xl flex flex-col gap-gutter-lg">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="self-start inline-flex items-center justify-center px-3 py-1 rounded-sm bg-light-primary-container border border-metallic-dark text-metallic-light font-mono text-label-sm uppercase tracking-wider">
+              <span data-design-text-token="label-sm">Precision Automotive Hardware</span>
+            </span>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance">Upgrade Your Drive.</h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-metallic-light max-w-prose text-pretty">Premium accessories. Exceptional quality. Designed for every journey.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="/shop" data-component-id="button-primary-inverted" data-component-type="button" data-component-variant="primary-inverted" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-lg">Shop Now</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#categories" data-component-id="button-secondary-inverted" data-component-type="button" data-component-variant="secondary-inverted" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-metallic text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">Explore Collections</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Value Proposition Strip -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-gutter-lg px-gutter-md lg:px-gutter-lg">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">verified</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">OEM-Grade Fitment</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vehicle-specific tolerances tested across 40+ brands</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">local_shipping</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pan-India Dispatch</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Insured express delivery within 48 to 72 hours</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">support_agent</span>
+            <div>
+              <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Direct WhatsApp Concierge</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Instant compatibility check &amp; order confirmation</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Categories (All 10 Categories) -->
+      <section id="categories" class="py-section px-gutter-md lg:px-gutter-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">10 Curated Divisions</span>
+              <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">Shop by Category</h2>
+            </div>
+            <a href="#featured" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">
+              <span>View Full Catalog</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-gutter-md items-stretch">
+            <!-- 1. Interior Accessories -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">airline_seat_recline_extra</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Interior Accessories</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">38 Items</p>
+              </div>
+            </a>
+
+            <!-- 2. Exterior Accessories -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_car</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Exterior Accessories</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">29 Items</p>
+              </div>
+            </a>
+
+            <!-- 3. Car LED Lighting -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">light_mode</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Car LED Lighting</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">24 Items</p>
+              </div>
+            </a>
+
+            <!-- 4. Car Care & Detailing -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">auto_awesome</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Car Care &amp; Detailing</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">31 Items</p>
+              </div>
+            </a>
+
+            <!-- 5. Seat Covers & Floor Mats -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">grid_view</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Seat Covers &amp; Floor Mats</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">42 Items</p>
+              </div>
+            </a>
+
+            <!-- 6. Car Perfumes -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">air</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Car Perfumes</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">16 Items</p>
+              </div>
+            </a>
+
+            <!-- 7. Infotainment & Audio Systems -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">speaker</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Infotainment &amp; Audio Systems</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">19 Items</p>
+              </div>
+            </a>
+
+            <!-- 8. Mobile Holders & Chargers -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">charging_station</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Mobile Holders &amp; Chargers</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">22 Items</p>
+              </div>
+            </a>
+
+            <!-- 9. Automotive Styling Accessories -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">speed</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Automotive Styling Accessories</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">27 Items</p>
+              </div>
+            </a>
+
+            <!-- 10. Car Cleaning Products -->
+            <a href="#featured" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">cleaning_services</span>
+              </div>
+              <div>
+                <h3 class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Car Cleaning Products</h3>
+                <p class="font-mono text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">25 Items</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section id="featured" class="py-section px-gutter-md lg:px-gutter-lg bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Signature Selection</span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">Featured Products</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- Product 1 -->
+            <article data-product="forged-carbon-steering-trim" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative aspect-square rounded-sm overflow-hidden bg-light-surface-container">
+                  <img src="/images/storefront/steering-front.webp" alt="Forged Carbon Steering Trim" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                  <button type="button" aria-label="Save Forged Carbon Steering Trim to wishlist" data-click="toggleWishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Interior Accessories</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md"><a class="hover:underline" href="/product-details?item=forged-carbon-steering-trim">Forged Carbon Steering Trim</a></h3>
+                  <div class="flex items-baseline gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹6,499</span>
+                    <span class="font-mono text-label-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="label-sm">₹7,999</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" data-click="addToCart" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to Cart</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 2 -->
+            <article data-product="pro-beam-h7-led-matrix-kit" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative aspect-square rounded-sm overflow-hidden bg-light-surface-container">
+                  <img src="/images/storefront/h7-led-kit.webp" alt="Pro-Beam H7 LED Matrix Kit" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                  <button type="button" aria-label="Save Pro-Beam H7 LED Matrix Kit to wishlist" data-click="toggleWishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Car LED Lighting</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md"><a class="hover:underline" href="/product-details?item=pro-beam-h7-led-matrix-kit">Pro-Beam H7 LED Matrix Kit</a></h3>
+                  <div class="flex items-baseline gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹4,850</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" data-click="addToCart" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to Cart</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 3 -->
+            <article data-product="7d-all-weather-monogram-mats" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative aspect-square rounded-sm overflow-hidden bg-light-surface-container">
+                  <img src="/images/storefront/all-weather-mats.webp" alt="7D All-Weather Monogram Mats" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                  <button type="button" aria-label="Save 7D All-Weather Monogram Mats to wishlist" data-click="toggleWishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Seat Covers &amp; Floor Mats</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md"><a class="hover:underline" href="/product-details?item=7d-all-weather-monogram-mats">7D All-Weather Monogram Mats</a></h3>
+                  <div class="flex items-baseline gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹5,299</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" data-click="addToCart" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to Cart</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 4 -->
+            <article data-product="cnc-magsafe-dash-charger" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="relative aspect-square rounded-sm overflow-hidden bg-light-surface-container">
+                  <img src="/images/magsafe-dash-charger.png" alt="CNC MagSafe Dash Charger" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                  <button type="button" aria-label="Save CNC MagSafe Dash Charger to wishlist" data-click="toggleWishlist" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                  </button>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Mobile Holders &amp; Chargers</span>
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md"><a class="hover:underline" href="/product-details?item=cnc-magsafe-dash-charger">CNC MagSafe Dash Charger</a></h3>
+                  <div class="flex items-baseline gap-gutter-sm">
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹2,990</span>
+                    <span class="font-mono text-label-sm text-light-on-surface-variant line-through tabular-nums" data-design-text-token="label-sm">₹3,490</span>
+                  </div>
+                </div>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" data-click="addToCart" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+                  <span data-design-text-token="label-lg">Add to Cart</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Special Offers Banner -->
+      <section id="offers" class="relative bg-light-primary text-light-on-primary overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="/images/storefront/cabin-care-kit.webp" alt="Ceramic and cabin care kit" class="w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-primary via-light-primary/90 to-light-primary/40"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-16 lg:py-24 flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+          <div class="max-w-xl flex flex-col gap-gutter-md">
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="self-start inline-flex items-center justify-center px-3 py-1 rounded-sm bg-success text-on-success font-mono text-label-sm uppercase">
+              <span data-design-text-token="label-sm">Limited Bundle — Save 20%</span>
+            </span>
+            <h2 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-primary text-balance" data-design-text-token="display-md">Studio Ceramic &amp; Cabin Care Kit</h2>
+            <p class="font-body text-body-lg text-metallic-light text-pretty" data-design-text-token="body-lg">
+              9H SiO2 paint sealant, pH-neutral foam wash, and Nappa leather conditioner in one protective travel case.
+            </p>
+          </div>
+          <div>
+            <a href="#new-arrivals" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container">
+              <span data-design-text-token="label-lg">Claim Bundle Offer</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers & New Arrivals -->
+      <section id="new-arrivals" class="py-section px-gutter-md lg:px-gutter-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+
+          <!-- Best Sellers -->
+          <div class="flex flex-col gap-gutter-lg">
+            <div class="flex items-end justify-between gap-gutter-md">
+              <div>
+                <span class="font-mono text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Driver Favorites</span>
+                <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Best Sellers</h2>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+              <!-- Best Seller 1 -->
+              <article data-product="obsidian-9h-ceramic-sealant" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+                <div class="flex flex-col gap-gutter-md">
+                  <div class="relative aspect-square rounded-sm overflow-hidden bg-light-surface-container">
+                    <img src="/images/storefront/ceramic-sealant.webp" alt="Obsidian 9H Ceramic Sealant" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-mono text-label-sm uppercase" data-design-text-token="label-sm">Best Seller</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Car Care &amp; Detailing</span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md"><a class="hover:underline" href="/product-details?item=obsidian-9h-ceramic-sealant">Obsidian 9H Ceramic Sealant</a></h3>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹3,200</span>
+                  </div>
+                </div>
+                <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" data-click="addToCart" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                    <span data-design-text-token="label-lg">Add to Cart</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Best Seller 2 -->
+              <article data-product="titanium-vent-diffuser-noir" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+                <div class="flex flex-col gap-gutter-md">
+                  <div class="relative aspect-square rounded-sm overflow-hidden bg-light-surface-container">
+                    <img src="/images/storefront/vent-diffuser.webp" alt="Titanium Vent Diffuser — Noir" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-primary text-light-on-primary font-mono text-label-sm uppercase" data-design-text-token="label-sm">Best Seller</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Car Perfumes</span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md"><a class="hover:underline" href="/product-details?item=titanium-vent-diffuser-noir">Titanium Vent Diffuser — Noir</a></h3>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹1,499</span>
+                  </div>
+                </div>
+                <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" data-click="addToCart" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                    <span data-design-text-token="label-lg">Add to Cart</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- New Arrival 1 -->
+              <article data-product="64-color-optical-ambient-kit" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+                <div class="flex flex-col gap-gutter-md">
+                  <div class="relative aspect-square rounded-sm overflow-hidden bg-light-surface-container">
+                    <img src="/images/storefront/ambient-lighting-kit.webp" alt="64-Color Optical Ambient Kit" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-surface-container-high text-light-on-surface font-mono text-label-sm uppercase" data-design-text-token="label-sm">New Arrival</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Automotive Styling</span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md"><a class="hover:underline" href="/product-details?item=64-color-optical-ambient-kit">64-Color Optical Ambient Kit</a></h3>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹4,199</span>
+                  </div>
+                </div>
+                <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" data-click="addToCart" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                    <span data-design-text-token="label-lg">Add to Cart</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- New Arrival 2 -->
+              <article data-product="nappa-quilted-seat-covers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant transition-colors duration-state-change hover:border-light-primary">
+                <div class="flex flex-col gap-gutter-md">
+                  <div class="relative aspect-square rounded-sm overflow-hidden bg-light-surface-container">
+                    <img src="/images/storefront/nappa-seat-covers.webp" alt="Nappa Quilted Seat Covers" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105">
+                    <span class="absolute top-3 left-3 px-2.5 py-1 rounded-sm bg-light-surface-container-high text-light-on-surface font-mono text-label-sm uppercase" data-design-text-token="label-sm">New Arrival</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Seat Covers &amp; Floor Mats</span>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md"><a class="hover:underline" href="/product-details?item=nappa-quilted-seat-covers">Nappa Quilted Seat Covers</a></h3>
+                    <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">₹14,999</span>
+                  </div>
+                </div>
+                <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" data-click="addToCart" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+                    <span data-design-text-token="label-lg">Add to Cart</span>
+                  </button>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Brand Story Teaser -->
+      <section id="about" class="py-section px-gutter-md lg:px-gutter-lg bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Engineering &amp; Craft</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Built for Drivers Who Notice Every Millimeter</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Every APEX AUTO accessory is vetted for material longevity, thermal resistance, and OEM-grade cabin integration. Orders are verified personally by our fitment specialists via WhatsApp before dispatch.
+            </p>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-gutter-md">
+            <div class="p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <p class="font-headline text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">40+</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Vehicle Brands Supported</p>
+            </div>
+            <div class="p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <p class="font-headline text-display-md text-light-on-surface tabular-nums" data-design-text-token="display-md">248</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Curated Hardware SKUs</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-light-primary text-light-on-primary border-t border-metallic-dark">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-light-on-primary" aria-hidden="true">directions_car</span>
+            <span class="font-headline text-headline-sm tracking-wide uppercase" data-design-text-token="headline-sm">APEX AUTO</span>
+          </div>
+          <p class="font-body text-body-sm text-metallic-light max-w-xs text-pretty" data-design-text-token="body-sm">
+            Premium automotive accessories engineered for modern interiors, lighting, and protection.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-light-on-primary uppercase tracking-wider" data-design-text-token="label-md">Storefront</h3>
+          <a href="#top" class="font-body text-body-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="body-sm">Home</a>
+          <a href="/shop" class="font-body text-body-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="body-sm">Shop Catalog</a>
+          <a href="#categories" class="font-body text-body-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="body-sm">Collections</a>
+          <a href="/about" class="font-body text-body-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="body-sm">About Us</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-light-on-primary uppercase tracking-wider" data-design-text-token="label-md">Top Categories</h3>
+          <a href="#categories" class="font-body text-body-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="body-sm">Interior Accessories</a>
+          <a href="#categories" class="font-body text-body-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="body-sm">Car LED Lighting</a>
+          <a href="#categories" class="font-body text-body-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="body-sm">Seat Covers &amp; Floor Mats</a>
+          <a href="#categories" class="font-body text-body-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="body-sm">Car Care &amp; Detailing</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-light-on-primary uppercase tracking-wider" data-design-text-token="label-md">Direct Support</h3>
+          <p class="font-mono text-label-sm text-metallic-light" data-design-text-token="label-sm">WhatsApp: +91 8129080106</p>
+          <p class="font-body text-body-sm text-metallic-light" data-design-text-token="body-sm">concierge@apexauto.in</p>
+          <p class="font-body text-body-sm text-metallic-light" data-design-text-token="body-sm">Instagram: @apexauto.official</p>
+        </div>
+      </div>
+
+      <div class="border-t border-metallic-dark px-gutter-md lg:px-gutter-lg py-gutter-md">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-metallic-light" data-design-text-token="body-sm">© 2026 APEX AUTO. All rights reserved.</p>
+          <p class="font-mono text-label-sm text-metallic-light" data-design-text-token="label-sm">Verified WhatsApp Checkout • +91 8129080106</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Toast Notification -->
+  <div id="toast" class="hidden fixed top-20 right-6 z-50 px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary border border-metallic-dark font-label text-label-md">
+    <span id="toast-message" data-design-text-token="label-md">Added to cart</span>
+  </div>

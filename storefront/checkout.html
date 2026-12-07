@@ -1,0 +1,83 @@
+<div class="min-h-screen flex flex-col">
+
+    <!-- Focused Task Flow Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="/cart" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span>Back to Cart</span>
+        </a>
+        <a href="/" class="flex items-center gap-gutter-sm text-light-on-surface">
+          <span class="font-headline text-headline-sm tracking-wide uppercase" data-design-text-token="headline-sm">APEX AUTO</span>
+        </a>
+        <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">WhatsApp Checkout</span>
+      </div>
+    </header>
+
+    <main class="flex-1 py-section px-gutter-md lg:px-gutter-lg bg-light-surface">
+      <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left: Customer & Vehicle Form -->
+        <section class="lg:col-span-7 flex flex-col gap-gutter-lg p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Step 1 of 1 — Order Request</span>
+            <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Delivery &amp; Vehicle Details</h1>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Your order request is saved as Pending and sent directly to our WhatsApp concierge (+91 8129080106) for fitment verification and confirmation.
+            </p>
+          </div>
+
+          <form id="checkout-form" data-submit="submitWhatsAppOrder" class="flex flex-col gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Customer Name</span>
+              <input id="cust-name" type="text" required placeholder="Arjun Nair" class="w-full px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Phone Number (WhatsApp)</span>
+              <input id="cust-phone" type="tel" required inputmode="numeric" placeholder="+91 98470 12345" class="w-full px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Car Make, Model &amp; Year</span>
+              <input id="cust-car" type="text" required placeholder="BMW 330i M Sport (2023)" class="w-full px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-textarea" data-component-type="input-field" data-component-variant="textarea" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Delivery Address</span>
+              <textarea id="cust-address" rows="3" required placeholder="Flat 14B, Marine Drive, Kochi, Kerala — 682031" class="w-full px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"></textarea>
+            </label>
+
+            <button type="submit" disabled data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="mt-gutter-sm w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Confirm Order via WhatsApp</span>
+            </button>
+          </form>
+
+          <div id="order-status-box" class="hidden p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <span class="font-mono text-label-sm text-success uppercase" data-design-text-token="label-sm">Order Saved (Status: Pending Admin Confirmation)</span>
+            <p id="wa-preview" class="font-mono text-body-sm text-light-on-surface whitespace-pre-line" data-design-text-token="body-sm"></p>
+          </div>
+        </section>
+
+        <!-- Right: Complete Order Summary -->
+        <aside class="lg:col-span-5 p-gutter-lg rounded bg-light-surface-container-low border border-light-outline-variant flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Complete Order Summary</h2><div id="basket-items" class="flex flex-col gap-gutter-md"></div><div class="p-gutter-md rounded-sm bg-light-surface-container border border-light-outline-variant flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">verified_user</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Orders remain pending until manually confirmed by our admin team.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-metallic-dark">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-metallic-light" data-design-text-token="body-sm">© 2026 APEX AUTO. All rights reserved.</p>
+        <p class="font-mono text-label-sm text-metallic-light" data-design-text-token="label-sm">WhatsApp Concierge • +91 8129080106</p>
+      </div>
+    </footer>
+  </div>

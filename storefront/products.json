@@ -1,0 +1,288 @@
+{
+  "forged-carbon-steering-trim": {
+    "name": "Forged Carbon Steering Trim",
+    "price": 6499,
+    "image": "/images/storefront/steering-front.webp",
+    "category": "Interior Accessories",
+    "brand": "bmw",
+    "gallery": [
+      {
+        "src": "/images/storefront/steering-front.webp",
+        "label": "Front view"
+      },
+      {
+        "src": "/images/storefront/steering-angle.webp",
+        "label": "45-degree view"
+      },
+      {
+        "src": "/images/storefront/steering-close-up.webp",
+        "label": "Carbon fiber close-up"
+      },
+      {
+        "src": "/images/storefront/steering-installed.webp",
+        "label": "Installed view"
+      }
+    ]
+  },
+  "pro-beam-h7-led-matrix-kit": {
+    "name": "Pro-Beam H7 LED Matrix Kit",
+    "price": 4850,
+    "image": "/images/storefront/h7-led-kit.webp",
+    "category": "Car LED Lighting",
+    "brand": "hyundai",
+    "gallery": [
+      {
+        "src": "/images/storefront/h7-led-kit.webp",
+        "label": "Front view"
+      },
+      {
+        "src": "/images/storefront/h7-led-kit-three-quarter.webp",
+        "label": "Three-quarter view"
+      },
+      {
+        "src": "/images/storefront/h7-led-kit-side.webp",
+        "label": "Side profile"
+      },
+      {
+        "src": "/images/storefront/h7-led-kit-connector.webp",
+        "label": "Connector close-up"
+      },
+      {
+        "src": "/images/storefront/h7-led-kit-pair.webp",
+        "label": "Elevated pair view"
+      }
+    ]
+  },
+  "7d-all-weather-monogram-mats": {
+    "name": "7D All-Weather Monogram Mats",
+    "price": 5299,
+    "image": "/images/storefront/all-weather-mats.webp",
+    "category": "Seat Covers & Floor Mats",
+    "brand": "mahindra",
+    "gallery": [
+      {
+        "src": "/images/storefront/all-weather-mats.webp",
+        "label": "Catalog view"
+      },
+      {
+        "src": "/images/storefront/all-weather-mats-view-1.webp",
+        "label": "Angled set view"
+      },
+      {
+        "src": "/images/storefront/all-weather-mats-view-2.webp",
+        "label": "Raised edge profile"
+      },
+      {
+        "src": "/images/storefront/all-weather-mats-view-3.webp",
+        "label": "Quilting and heel pad detail"
+      },
+      {
+        "src": "/images/storefront/all-weather-mats-view-4.webp",
+        "label": "Front mats from above"
+      }
+    ]
+  },
+  "10-25-frameless-carplay-display": {
+    "name": "10.25\" Frameless CarPlay Display",
+    "price": 24999,
+    "image": "/images/storefront/carplay-display-angle.webp",
+    "category": "Infotainment & Audio Systems",
+    "brand": "hyundai",
+    "gallery": [
+      {
+        "src": "/images/storefront/carplay-display-angle.webp",
+        "label": "Catalog view"
+      },
+      {
+        "src": "/images/storefront/carplay-display-view-1.webp",
+        "label": "Front view"
+      },
+      {
+        "src": "/images/storefront/carplay-display-view-2.webp",
+        "label": "Front-right angle"
+      },
+      {
+        "src": "/images/storefront/carplay-display-view-3.webp",
+        "label": "Bezel and mount detail"
+      },
+      {
+        "src": "/images/storefront/carplay-display-view-4.webp",
+        "label": "Elevated view"
+      }
+    ]
+  },
+  "cnc-magsafe-dash-charger": {
+    "name": "CNC MagSafe Dash Charger",
+    "price": 2990,
+    "image": "/images/magsafe-dash-charger.png",
+    "category": "Mobile Holders & Chargers",
+    "brand": "universal",
+    "gallery": [
+      {
+        "src": "/images/magsafe-dash-charger.png",
+        "label": "Catalog view"
+      },
+      {
+        "src": "/images/storefront/magsafe-dash-charger-view-1.webp",
+        "label": "Front view"
+      },
+      {
+        "src": "/images/storefront/magsafe-dash-charger-view-2.webp",
+        "label": "Hinge and base profile"
+      },
+      {
+        "src": "/images/storefront/magsafe-dash-charger-view-3.webp",
+        "label": "Pivot and charging rim detail"
+      },
+      {
+        "src": "/images/storefront/magsafe-dash-charger-view-4.webp",
+        "label": "Elevated angle"
+      }
+    ]
+  },
+  "obsidian-9h-ceramic-sealant": {
+    "name": "Obsidian 9H Ceramic Sealant",
+    "price": 3200,
+    "image": "/images/storefront/ceramic-sealant.webp",
+    "category": "Car Care & Detailing",
+    "brand": "universal",
+    "gallery": [
+      {
+        "src": "/images/storefront/ceramic-sealant.webp",
+        "label": "Catalog view"
+      },
+      {
+        "src": "/images/storefront/ceramic-sealant-view-1.webp",
+        "label": "Low three-quarter view"
+      },
+      {
+        "src": "/images/storefront/ceramic-sealant-view-2.webp",
+        "label": "Overhead view"
+      },
+      {
+        "src": "/images/storefront/ceramic-sealant-view-3.webp",
+        "label": "Bottle cap detail"
+      },
+      {
+        "src": "/images/storefront/ceramic-sealant-view-4.webp",
+        "label": "Applicator foreground"
+      }
+    ]
+  },
+  "titanium-vent-diffuser-noir": {
+    "name": "Titanium Vent Diffuser — Noir",
+    "price": 1499,
+    "image": "/images/storefront/vent-diffuser.webp",
+    "category": "Car Perfumes",
+    "brand": "universal",
+    "gallery": [
+      {
+        "src": "/images/storefront/vent-diffuser.webp",
+        "label": "Catalog view"
+      },
+      {
+        "src": "/images/storefront/vent-diffuser-view-1.webp",
+        "label": "Reverse three-quarter"
+      },
+      {
+        "src": "/images/storefront/vent-diffuser-view-2.webp",
+        "label": "Clip profile"
+      },
+      {
+        "src": "/images/storefront/vent-diffuser-view-3.webp",
+        "label": "Brushed finish detail"
+      },
+      {
+        "src": "/images/storefront/vent-diffuser-view-4.webp",
+        "label": "Elevated view"
+      }
+    ]
+  },
+  "studio-snow-foam-wash-kit": {
+    "name": "Studio Snow Foam Wash Kit",
+    "price": 2450,
+    "image": "/images/storefront/snow-foam-kit.webp",
+    "category": "Car Cleaning Products",
+    "brand": "universal",
+    "gallery": [
+      {
+        "src": "/images/storefront/snow-foam-kit.webp",
+        "label": "Catalog view"
+      },
+      {
+        "src": "/images/storefront/snow-foam-kit-view-1.webp",
+        "label": "Angled kit view"
+      },
+      {
+        "src": "/images/storefront/snow-foam-kit-view-2.webp",
+        "label": "Cannon side profile"
+      },
+      {
+        "src": "/images/storefront/snow-foam-kit-view-3.webp",
+        "label": "Connector and valve detail"
+      },
+      {
+        "src": "/images/storefront/snow-foam-kit-view-4.webp",
+        "label": "Overhead view"
+      }
+    ]
+  },
+  "64-color-optical-ambient-kit": {
+    "name": "64-Color Optical Ambient Kit",
+    "price": 4199,
+    "image": "/images/storefront/ambient-lighting-kit.webp",
+    "category": "Automotive Styling",
+    "brand": "universal",
+    "gallery": [
+      {
+        "src": "/images/storefront/ambient-lighting-kit.webp",
+        "label": "Catalog view"
+      },
+      {
+        "src": "/images/storefront/ambient-lighting-kit-view-1.webp",
+        "label": "Angled kit view"
+      },
+      {
+        "src": "/images/storefront/ambient-lighting-kit-view-2.webp",
+        "label": "Overhead view"
+      },
+      {
+        "src": "/images/storefront/ambient-lighting-kit-view-3.webp",
+        "label": "Illuminated tips detail"
+      },
+      {
+        "src": "/images/storefront/ambient-lighting-kit-view-4.webp",
+        "label": "Controller detail"
+      }
+    ]
+  },
+  "nappa-quilted-seat-covers": {
+    "name": "Nappa Quilted Seat Covers",
+    "price": 14999,
+    "image": "/images/storefront/nappa-seat-covers.webp",
+    "category": "Seat Covers & Floor Mats",
+    "brand": "universal",
+    "gallery": [
+      {
+        "src": "/images/storefront/nappa-seat-covers.webp",
+        "label": "Catalog view"
+      },
+      {
+        "src": "/images/storefront/nappa-seat-covers-view-1.webp",
+        "label": "Left three-quarter view"
+      },
+      {
+        "src": "/images/storefront/nappa-seat-covers-view-2.webp",
+        "label": "Side profile"
+      },
+      {
+        "src": "/images/storefront/nappa-seat-covers-view-3.webp",
+        "label": "Quilted stitching detail"
+      },
+      {
+        "src": "/images/storefront/nappa-seat-covers-view-4.webp",
+        "label": "Right three-quarter view"
+      }
+    ]
+  }
+}

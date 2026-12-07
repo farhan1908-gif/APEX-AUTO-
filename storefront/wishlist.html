@@ -1,0 +1,76 @@
+<div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-gutter-md lg:px-gutter-lg border-b border-metallic-dark">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+        <p class="font-mono text-label-sm text-metallic-light uppercase tracking-wider" data-design-text-token="label-sm">
+          Complimentary Express Shipping on Orders Above ₹4,999
+        </p>
+        <div class="hidden md:flex items-center gap-gutter-lg">
+          <a href="/contact" class="font-mono text-label-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="label-sm">
+            WhatsApp Support: +91 8129080106
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <header class="store-header sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="store-header-bar max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="/" class="flex items-center gap-gutter-sm text-light-on-surface">
+          <span class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_car</span>
+          </span>
+          <span class="font-headline text-headline-sm tracking-wide uppercase" data-design-text-token="headline-sm">APEX AUTO</span>
+        </a>
+
+        <nav id="primary-navigation" aria-label="Primary" class="store-primary-nav hidden lg:flex items-center gap-gutter-xl">
+          <a href="/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Home</a>
+          <a href="/#categories" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Collections</a>
+          <a href="/#offers" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Offers</a>
+          <a href="/shop" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Shop</a>
+          <a href="/about" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">About</a>
+          <a href="/contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="store-header-actions flex items-center gap-gutter-sm">
+          <button type="button" data-click="toggleMobileMenu" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation" class="store-menu-toggle inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-light-outline-variant lg:hidden">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <a href="/wishlist" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border-2 border-light-primary bg-light-surface-container-lowest text-light-primary">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+            <span data-basket-count="wishlist" hidden aria-hidden="true" class="absolute -top-1 -right-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-light-primary px-1.5 font-mono text-label-sm text-light-on-primary"></span>
+          </a>
+          <a href="/cart" aria-label="Shopping cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span data-basket-count="cart" hidden aria-hidden="true" class="absolute -top-1 -right-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-light-primary px-1.5 font-mono text-label-sm text-light-on-primary"></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-section px-gutter-md lg:px-gutter-lg bg-light-surface">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+          <div>
+            <span class="font-mono text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Saved Garage Items</span>
+            <h1 class="font-headline text-display-md-mobile lg:text-display-md text-light-on-surface" data-design-text-token="display-md">Your Wishlist</h1>
+          </div>
+          <a href="/shop" class="font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">Continue Shopping</a>
+        </div>
+
+        <div id="wishlist-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Saved Item 1 -->
+          <div id="basket-items" class="contents"></div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-metallic-dark">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-metallic-light" data-design-text-token="body-sm">© 2026 APEX AUTO. All rights reserved.</p>
+        <p class="font-mono text-label-sm text-metallic-light" data-design-text-token="label-sm">Verified WhatsApp Checkout • +91 8129080106</p>
+      </div>
+    </footer>
+  </div>

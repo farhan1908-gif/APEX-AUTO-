@@ -1,0 +1,107 @@
+<div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary py-2 px-gutter-md lg:px-gutter-lg border-b border-metallic-dark">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-md">
+        <p class="font-mono text-label-sm text-metallic-light uppercase tracking-wider" data-design-text-token="label-sm">
+          Complimentary Express Shipping on Orders Above ₹4,999
+        </p>
+        <div class="hidden md:flex items-center gap-gutter-lg">
+          <a href="/contact" class="font-mono text-label-sm text-metallic-light hover:text-light-on-primary" data-design-text-token="label-sm">
+            WhatsApp Support: +91 8129080106
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <header class="store-header sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="store-header-bar max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="/" class="flex items-center gap-gutter-sm text-light-on-surface">
+          <span class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_car</span>
+          </span>
+          <span class="font-headline text-headline-sm tracking-wide uppercase" data-design-text-token="headline-sm">APEX AUTO</span>
+        </a>
+
+        <nav id="primary-navigation" aria-label="Primary" class="store-primary-nav hidden lg:flex items-center gap-gutter-xl">
+          <a href="/" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Home</a>
+          <a href="/#categories" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Collections</a>
+          <a href="/#offers" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Offers</a>
+          <a href="/shop" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Shop</a>
+          <a href="/about" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">About</a>
+          <a href="/contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary py-1" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="store-header-actions flex items-center gap-gutter-sm">
+          <button type="button" data-click="toggleMobileMenu" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation" class="store-menu-toggle inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-light-outline-variant lg:hidden">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+          <a href="/wishlist" aria-label="Wishlist" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">favorite</span>
+            <span data-basket-count="wishlist" hidden aria-hidden="true" class="absolute -top-1 -right-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-light-primary px-1.5 font-mono text-label-sm text-light-on-primary"></span>
+          </a>
+          <a href="/cart" aria-label="Shopping cart" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span data-basket-count="cart" hidden aria-hidden="true" class="absolute -top-1 -right-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-light-primary px-1.5 font-mono text-label-sm text-light-on-primary"></span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Editorial Hero -->
+      <section class="relative bg-light-primary text-light-on-primary overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="/images/storefront/engineering-studio.webp" alt="APEX AUTO engineering studio" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-light-primary via-light-primary/85 to-light-primary/30"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-20 lg:py-28">
+          <div class="max-w-2xl flex flex-col gap-gutter-md">
+            <span class="font-mono text-label-sm text-metallic-light uppercase tracking-wider" data-design-text-token="label-sm">Our Brand Story</span>
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">Engineered for Every Kilometer.</h1>
+            <p class="font-body text-body-lg text-metallic-light text-pretty" data-design-text-token="body-lg">
+              Founded by automotive enthusiasts, APEX AUTO bridges the gap between factory OEM precision and bespoke cabin &amp; exterior upgrades.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quality, Mission, Commitment -->
+      <section class="py-section px-gutter-md lg:px-gutter-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="material-symbols-outlined text-display-md text-light-primary" aria-hidden="true">precision_manufacturing</span>
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Product Quality</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              We source aerospace-grade aluminum, 3K dry carbon fiber, and automotive-tested polymers that withstand extreme cabin heat and daily wear.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="material-symbols-outlined text-display-md text-light-primary" aria-hidden="true">explore</span>
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Our Mission</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              To make luxury-grade interior styling, safety lighting, and ceramic protection accessible with guaranteed vehicle-specific compatibility.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col gap-gutter-md p-gutter-lg rounded bg-light-surface-container-lowest border border-light-outline-variant">
+            <span class="material-symbols-outlined text-display-md text-light-primary" aria-hidden="true">handshake</span>
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Customer Commitment</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Every order is personally reviewed by our fitment team over WhatsApp before dispatch, ensuring you receive the exact part for your car model.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-metallic-dark">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg py-gutter-xl flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-sm text-metallic-light" data-design-text-token="body-sm">© 2026 APEX AUTO. All rights reserved.</p>
+        <p class="font-mono text-label-sm text-metallic-light" data-design-text-token="label-sm">Verified WhatsApp Checkout • +91 8129080106</p>
+      </div>
+    </footer>
+  </div>
